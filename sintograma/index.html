@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sintograma · Tu gráfica del ciclo en el móvil</title>
+<meta name="description" content="Sintograma: registra la temperatura basal, la mucosidad y los signos del ciclo y ve tu gráfica como en papel. Sin cuentas y sin internet.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --granate: #b23a5b; --fondo: #fbf7f8; --texto: #2b2326; --suave: #7a6a70; --borde: #eadde1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--granate); color: #fff; }
+  .cab { max-width: 760px; margin: 0 auto; padding: 28px 16px; display: flex; align-items: center; gap: 16px; }
+  .cab img { width: 64px; height: 64px; border-radius: 16px; }
+  .cab h1 { margin: 0; font-size: 1.6rem; }
+  .cab p { margin: 2px 0 0; opacity: .85; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h2 { color: var(--granate); font-size: 1.15rem; margin: 32px 0 10px; }
+  a { color: var(--granate); }
+  ul { padding-left: 1.2em; }
+  .enlaces { display: grid; gap: 12px; }
+  .enlace { display: block; background: #fff; border: 1px solid var(--borde); border-radius: 14px; padding: 14px 18px; text-decoration: none; color: var(--texto); }
+  .enlace:hover, .enlace:focus-visible { border-color: var(--granate); }
+  .enlace b { color: var(--granate); display: block; }
+  .enlace span { color: var(--suave); font-size: .95rem; }
+  .nota { color: var(--suave); font-size: .9rem; margin-top: 32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="cab">
+    <img src="icon.png" alt="">
+    <div><h1>Sintograma</h1><p>Tu gráfica del ciclo en el móvil</p></div>
+  </div>
+</header>
+<main>
+  <p>Registra cada día la temperatura basal, la mucosidad, el cuello del útero, las relaciones y otros síntomas, y ve tu gráfica con el mismo formato que la hoja en papel.</p>
+  <ul>
+    <li>Gráfica por ciclo con línea base, como en papel.</li>
+    <li>PDF de la gráfica con tus datos para enviarlo a tu profesional sanitario.</li>
+    <li>Copias de seguridad y paso de datos a otro móvil por Bluetooth.</li>
+    <li>Sin cuentas, sin publicidad y sin internet: todo se guarda en tu móvil.</li>
+  </ul>
+
+  <h2>Información</h2>
+  <div class="enlaces">
+    <a class="enlace" href="privacidad.html"><b>Política de privacidad</b><span>Qué datos guarda la app y dónde (solo en tu móvil).</span></a>
+    <a class="enlace" href="terms.html"><b>Términos del servicio / Terms of Service</b><span>Condiciones de uso de la app (español e inglés).</span></a>
+    <a class="enlace" href="mailto:ruizcis.dev@gmail.com?subject=Sintograma"><b>Contacto</b><span>ruizcis.dev@gmail.com</span></a>
+  </div>
+
+  <p class="nota">Sintograma es una herramienta para anotar y visualizar tus registros. No es un producto sanitario ni un método anticonceptivo por sí sola: interpreta tus gráficas con un profesional sanitario.</p>
+</main>
+</body>
+</html>
