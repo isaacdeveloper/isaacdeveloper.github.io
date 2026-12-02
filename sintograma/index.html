@@ -25,16 +25,21 @@
   .enlace b { color: var(--granate); display: block; }
   .enlace span { color: var(--suave); font-size: .95rem; }
   .nota { color: var(--suave); font-size: .9rem; margin-top: 32px; }
+  .idioma { color: var(--suave); margin: 0 0 8px; }
+  section + section { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--borde); }
 </style>
 </head>
 <body>
 <header>
   <div class="cab">
     <img src="icon.png" alt="">
-    <div><h1>Sintograma</h1><p>Tu gráfica del ciclo en el móvil</p></div>
+    <div><h1>Sintograma</h1><p>Tu gráfica del ciclo en el móvil · Your cycle chart on your phone</p></div>
   </div>
 </header>
 <main>
+  <p class="idioma"><a href="#es">Español</a> · <a href="#en">English</a></p>
+
+  <section id="es" lang="es">
   <p>Registra cada día la temperatura basal, la mucosidad, el cuello del útero, las relaciones y otros síntomas, y ve tu gráfica con el mismo formato que la hoja en papel.</p>
   <ul>
     <li>Gráfica por ciclo con línea base, como en papel.</li>
@@ -53,6 +58,29 @@
   </div>
 
   <p class="nota">Sintograma es una herramienta para anotar y visualizar tus registros. No es un producto sanitario ni un método anticonceptivo por sí sola: interpreta tus gráficas con un profesional sanitario.</p>
+  </section>
+
+  <section id="en" lang="en">
+  <h2>Your cycle chart on your phone</h2>
+  <p>Record your basal body temperature, cervical mucus, cervix, intercourse and other symptoms every day, and see your chart in the same format as the paper sheet. The app is in Spanish.</p>
+  <ul>
+    <li>One chart per cycle with a coverline, just like on paper.</li>
+    <li>A PDF of the chart with your details to send to your healthcare professional.</li>
+    <li>Backups and data transfer to another phone over Bluetooth.</li>
+    <li>Your cycle data is stored only on your phone: no ads and no analytics.</li>
+    <li>Developed in collaboration with COSPLAN, which manages the access accounts.</li>
+  </ul>
+
+  <h2>Information</h2>
+  <div class="enlaces">
+    <a class="enlace" href="privacidad.html#en"><b>Privacy policy</b><span>What data the app stores and where: your cycle data, only on your phone; your email, for your account.</span></a>
+    <a class="enlace" href="eliminar-cuenta.html#en"><b>Delete your account</b><span>How to ask for your account to be deleted and what is deleted.</span></a>
+    <a class="enlace" href="terms.html#en"><b>Terms of Service</b><span>Terms of use of the app (Spanish and English).</span></a>
+    <a class="enlace" href="mailto:ruizcis.dev@gmail.com?subject=Sintograma"><b>Contact</b><span>ruizcis.dev@gmail.com</span></a>
+  </div>
+
+  <p class="nota">Sintograma is a tool to record and chart your observations. It is not a medical device or a contraceptive method on its own: review your charts with a healthcare professional.</p>
+  </section>
 </main>
 </body>
 </html>

@@ -23,16 +23,21 @@
   ol, ul { padding-left: 1.2em; }
   li { margin-bottom: 6px; }
   code { font-size: .95em; }
+  .idioma { color: var(--suave); margin: 0 0 8px; }
+  section + section { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--borde); }
 </style>
 </head>
 <body>
 <header>
   <div class="cab">
     <img src="icon.png" alt="">
-    <div><h1>Sintograma</h1><p>Eliminar tu cuenta</p></div>
+    <div><h1>Sintograma</h1><p>Eliminar tu cuenta · Delete your account</p></div>
   </div>
 </header>
 <main>
+  <p class="idioma"><a href="#es">Español</a> · <a href="#en">English</a></p>
+
+  <section id="es" lang="es">
   <p class="fecha">Sintograma · app de Isaac Ruiz, desarrollada en colaboración con COSPLAN</p>
 
   <p>Las cuentas de <strong>Sintograma</strong> las gestiona <strong>COSPLAN</strong>, Centro de Orientación Familiar de Pamplona. Para eliminar tu cuenta, pídeselo por email.</p>
@@ -60,6 +65,38 @@
 
   <h2>Más información</h2>
   <p>Consulta la <a href="privacidad.html">política de privacidad</a>. Dudas sobre tu cuenta: <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. Sobre la app: <a href="mailto:ruizcis.dev@gmail.com">ruizcis.dev@gmail.com</a>.</p>
+  </section>
+
+  <section id="en" lang="en">
+  <h2>Delete your account</h2>
+  <p class="fecha">Sintograma · app by Isaac Ruiz, developed in collaboration with COSPLAN</p>
+
+  <p><strong>Sintograma</strong> accounts are managed by <strong>COSPLAN</strong>, a family counselling centre in Pamplona, Spain. To delete your account, ask them by email.</p>
+
+  <h2>How to request it</h2>
+  <p><strong>From the app</strong> (the app is in Spanish):</p>
+  <ol>
+    <li>Open the ⋮ menu (top right) and go to <strong>Acerca de</strong> (About).</li>
+    <li>Under “Tu cuenta” (Your account), tap <strong>Eliminar mi cuenta</strong> (Delete my account).</li>
+    <li>A ready-made email to COSPLAN opens, with your account’s email. Send it.</li>
+  </ol>
+  <p><strong>Without the app</strong>: write to <a href="mailto:cosplan@cosplan.com?subject=Eliminar%20mi%20cuenta%20de%20Sintograma">cosplan@cosplan.com</a> from your account’s email, with the subject “Eliminar mi cuenta de Sintograma”.</p>
+  <p class="destacado">COSPLAN will delete the account as soon as it receives the request.</p>
+
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your email and your (encrypted) password.</li>
+    <li>The sessions open on your phones (the type of phone and the connection dates).</li>
+    <li>The date the account was created and the date of your last access.</li>
+  </ul>
+  <p>Everything is deleted when the account is deleted; in the centre’s internal log your email is replaced by “deleted account”. Only the log of failed sign-in attempts (email and IP address) may remain for at most 24 hours; it exists to stop attacks and is deleted automatically.</p>
+
+  <h2>Your cycle data</h2>
+  <p>Your temperatures, symptoms and charts <strong>have never been sent to the server</strong>: they are only on your phone, so deleting the account does not delete them. To delete them, uninstall the app or, on Android, clear its data in the settings (Apps → Sintograma → Storage → Clear data). If you want to keep them, export a backup first (⋮ → “Exportar / importar datos”).</p>
+
+  <h2>More information</h2>
+  <p>See the <a href="privacidad.html#en">privacy policy</a>. Questions about your account: <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. About the app: <a href="mailto:ruizcis.dev@gmail.com">ruizcis.dev@gmail.com</a>.</p>
+  </section>
 </main>
 </body>
 </html>

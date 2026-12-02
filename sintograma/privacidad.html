@@ -23,16 +23,21 @@
   ul { padding-left: 1.2em; }
   li { margin-bottom: 6px; }
   code { font-size: .95em; }
+  .idioma { color: var(--suave); margin: 0 0 8px; }
+  section + section { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--borde); }
 </style>
 </head>
 <body>
 <header>
   <div class="cab">
     <img src="icon.png" alt="">
-    <div><h1>Sintograma</h1><p>Política de privacidad</p></div>
+    <div><h1>Sintograma</h1><p>Política de privacidad · Privacy policy</p></div>
   </div>
 </header>
 <main>
+  <p class="idioma"><a href="#es">Español</a> · <a href="#en">English</a></p>
+
+  <section id="es" lang="es">
   <p class="fecha">Última actualización: 2 de diciembre de 2026</p>
 
   <p class="destacado"><strong>En resumen:</strong> tus temperaturas, síntomas y gráficas se guardan solo en tu móvil y nunca se envían a ningún servidor. Lo único que sale del móvil es tu <strong>email</strong>, para entrar con tu cuenta, que gestiona COSPLAN.</p>
@@ -93,6 +98,71 @@
 
   <h2>Contacto</h2>
   <p>Sobre tu cuenta: <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. Sobre la app o esta política: <a href="mailto:ruizcis.dev@gmail.com">ruizcis.dev@gmail.com</a>.</p>
+  </section>
+
+  <section id="en" lang="en">
+  <h2>Privacy policy</h2>
+  <p class="fecha">Last updated: December 2, 2026</p>
+
+  <p class="destacado"><strong>In short:</strong> your temperatures, symptoms and charts are stored only on your phone and are never sent to any server. The only thing that leaves your phone is your <strong>email</strong>, to sign in with your account, which is managed by COSPLAN.</p>
+
+  <p>This policy explains how <strong>Sintograma</strong> (the “app”), an app to record basal body temperature and cycle signs, handles your data. The app is developed by Isaac Ruiz (the “developer”) in collaboration with <strong>COSPLAN</strong>, a family counselling centre in Pamplona, Spain (C/ San Fermín, 45, 1º C, 31003 Pamplona · <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>).</p>
+
+  <h2>Cycle data: only on your phone</h2>
+  <p>What you enter in the app is stored <strong>only on your device</strong>:</p>
+  <ul>
+    <li>the chart header details: name, date of birth, phone number, how the temperature is taken, shortest cycle and T-8;</li>
+    <li>the daily records: temperature and time taken, menstruation, cervical mucus (appearance, sensation and colour), ovulation test, intercourse, cervix and other symptoms;</li>
+    <li>the start date of each cycle.</li>
+  </ul>
+  <p>This is health data, so it does not leave your phone: it is not sent to the account server or anywhere else, and there is no analytics or advertising. Neither the developer nor COSPLAN has access to it.</p>
+
+  <h2>Your account</h2>
+  <p>An account is required to use the app. Accounts are managed by <strong>COSPLAN</strong> on its server (<code>sintograma-admin.cosplan.com</code>), and the connection is always encrypted (HTTPS).</p>
+  <ul>
+    <li><strong>Requesting access</strong>: when you open the app you enter your email. If you don’t have an account, <strong>your email is sent to COSPLAN</strong> as an access request; the centre activates it and gives you the password. Requests that are not activated are deleted after 30 days.</li>
+    <li><strong>What is stored on the server</strong>: your email, your encrypted password (nobody can read it), whether the account is active, the date it was created and the date of your last access. For each phone signed in, the type of phone (for example, “Android 13 · model”) and the dates of sign-in and last connection; sessions unused for 180 days are closed automatically.</li>
+    <li><strong>Security</strong>: to stop attempts to guess passwords, failed attempts are stored with the email and IP address for at most 24 hours.</li>
+    <li><strong>Purpose</strong>: only to let you into the app and to check from time to time that the account is still active. Your email is not used for advertising and is not shared with anyone.</li>
+  </ul>
+  <p>If you sign out or COSPLAN deactivates your account, the data on your phone is not deleted.</p>
+
+  <h2 id="delete">Deleting your account</h2>
+  <p>You can ask for your account to be deleted at any time by writing to COSPLAN, which manages the accounts: from the app (⋮ → Acerca de → <strong>Eliminar mi cuenta</strong>), which prepares the email, or directly to <a href="mailto:cosplan@cosplan.com?subject=Eliminar%20mi%20cuenta%20de%20Sintograma">cosplan@cosplan.com</a> with the subject “Eliminar mi cuenta de Sintograma” from your account’s email. Your email, your password and your phones’ sessions are deleted. More details in <a href="eliminar-cuenta.html#en">Delete your account</a>.</p>
+
+  <h2>Internet and permissions</h2>
+  <p>The app uses the internet <strong>only for the account</strong> (requesting access, signing in, checking that the account is still active and signing out). In addition, the app store may tell it whether a new version is available, without the app sending any personal data.</p>
+  <p>On Android it asks for <strong>Bluetooth</strong> permissions (“Nearby devices” on Android 12 or later) only for “Sincronizar con otro móvil” (sync with another phone). On Android 11 or earlier, Android also requires the location permission to search for other phones over Bluetooth: the app does not read or store your location. On iPhone it asks for the Bluetooth permission for the same purpose.</p>
+
+  <h2>When you share something</h2>
+  <p>Three actions take cycle information off your phone, and they only happen when you choose them:</p>
+  <ul>
+    <li><strong>Sharing the chart as a PDF</strong>, with the header details and the records of that cycle.</li>
+    <li><strong>Exporting a backup</strong>, a file with all your data.</li>
+    <li><strong>Syncing with another phone</strong> over Bluetooth.</li>
+  </ul>
+  <p>In the first two cases your phone’s share menu opens and you choose where it goes (email, WhatsApp, Drive, your healthcare professional…). From then on, that file is subject to the privacy policy of the service you choose. Keep backups somewhere safe, because they contain your health data.</p>
+  <p>When you <strong>sync with another phone</strong> (for example, your partner’s), all your data is sent directly over Bluetooth to the phone you choose, without going through the internet or any server. Both phones must be close to each other with the app open, and the first time the system asks you to pair them with a code shown on both; the connection is encrypted. Before sending to a new phone the app asks you to confirm. On the other phone the data is stored just like on yours.</p>
+  <p>When you <strong>import a backup</strong>, the app reads the file you choose and replaces the data on the phone with it. Nothing is sent.</p>
+
+  <h2>How to delete your cycle data</h2>
+  <p>You can delete a day from within the app. To delete everything, uninstall the app or, on Android, clear its data in the settings (Apps → Sintograma → Storage → Clear data). Since neither the developer nor COSPLAN keeps any copy, there is nothing else to delete.</p>
+
+  <h2>Your rights</h2>
+  <p>You can request access to, rectification or erasure of your account data, or object to its processing, by writing to <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. If you believe your request has not been properly handled, you can lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+  <h2>Children</h2>
+  <p>The app is not intended for minors.</p>
+
+  <h2>Notice</h2>
+  <p>Sintograma is a tool to record and chart your observations, like a paper chart. It is not a medical device or a contraceptive method on its own: review your charts with a healthcare professional.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If the app changes the way it handles data, this page will be updated with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>About your account: <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. About the app or this policy: <a href="mailto:ruizcis.dev@gmail.com">ruizcis.dev@gmail.com</a>.</p>
+  </section>
 </main>
 </body>
 </html>
