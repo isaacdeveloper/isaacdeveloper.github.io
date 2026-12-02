@@ -21,6 +21,8 @@
   .destacado { background: #fff; border: 1px solid var(--borde); border-radius: 14px; padding: 14px 18px; }
   a { color: var(--granate); }
   ul { padding-left: 1.2em; }
+  li { margin-bottom: 6px; }
+  code { font-size: .95em; }
 </style>
 </head>
 <body>
@@ -31,38 +33,54 @@
   </div>
 </header>
 <main>
-  <p class="fecha">Última actualización: 19 de noviembre de 2026</p>
+  <p class="fecha">Última actualización: 2 de diciembre de 2026</p>
 
-  <p class="destacado"><strong>En resumen:</strong> Sintograma no recoge ni envía ningún dato. Todo lo que registras se guarda solo en tu móvil. La app ni siquiera tiene permiso para usar internet.</p>
+  <p class="destacado"><strong>En resumen:</strong> tus temperaturas, síntomas y gráficas se guardan solo en tu móvil y nunca se envían a ningún servidor. Lo único que sale del móvil es tu <strong>email</strong>, para entrar con tu cuenta, que gestiona COSPLAN.</p>
 
-  <p>Esta política explica cómo trata tus datos <strong>Sintograma</strong> (la «app»), una app para Android para registrar la temperatura basal y los signos del ciclo, desarrollada por Isaac Ruiz (el «desarrollador»).</p>
+  <p>Esta política explica cómo trata tus datos <strong>Sintograma</strong> (la «app»), una app para registrar la temperatura basal y los signos del ciclo, desarrollada por Isaac Ruiz (el «desarrollador») en colaboración con <strong>COSPLAN</strong>, Centro de Orientación Familiar de Pamplona (C/ San Fermín, 45, 1º C, 31003 Pamplona · <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>).</p>
 
-  <h2>Qué datos guarda la app</h2>
+  <h2>Los datos del ciclo: solo en tu móvil</h2>
   <p>Lo que introduces en la app se guarda <strong>únicamente en tu dispositivo</strong>:</p>
   <ul>
     <li>los datos de la cabecera de la gráfica: nombre, fecha de nacimiento, teléfono, vía de toma de la temperatura, ciclo más corto y T-8;</li>
     <li>los registros diarios: temperatura y hora de la toma, menstruación, mucosidad (apariencia, sensación y color), test de ovulación, relaciones sexuales, cuello del útero y otros síntomas;</li>
     <li>las fechas de inicio de cada ciclo.</li>
   </ul>
-  <p>Son datos de salud y por eso no salen de tu móvil: no hay servidor, ni cuentas de usuario, ni analítica, ni publicidad. El desarrollador no tiene acceso a ellos.</p>
+  <p>Son datos de salud y por eso no salen de tu móvil: no se envían al servidor de las cuentas ni a ningún otro sitio, y no hay analítica ni publicidad. Ni el desarrollador ni COSPLAN tienen acceso a ellos.</p>
+
+  <h2>Tu cuenta</h2>
+  <p>Para usar la app hace falta una cuenta. Las cuentas las gestiona <strong>COSPLAN</strong> en su servidor (<code>sintograma-admin.cosplan.com</code>), y la conexión va siempre cifrada (HTTPS).</p>
+  <ul>
+    <li><strong>Pedir acceso</strong>: al abrir la app escribes tu email. Si no tienes cuenta, <strong>tu email se envía a COSPLAN</strong> como solicitud de acceso; el centro la activa y te da la contraseña. Las solicitudes que no se activan se borran a los 30 días.</li>
+    <li><strong>Qué se guarda en el servidor</strong>: tu email, tu contraseña cifrada (nadie puede leerla), si la cuenta está activa, la fecha de alta y la del último acceso. Por cada móvil con la sesión abierta, el tipo de móvil (por ejemplo, «Android 13 · modelo») y las fechas de entrada y de última conexión; las sesiones sin uso durante 180 días se cierran solas.</li>
+    <li><strong>Seguridad</strong>: para frenar los intentos de adivinar contraseñas, los intentos fallidos se guardan con el email y la dirección IP durante 24 horas como máximo.</li>
+    <li><strong>Para qué</strong>: solo para dejarte entrar en la app y comprobar de vez en cuando que la cuenta sigue activa. Tu email no se usa para publicidad ni se cede a nadie.</li>
+  </ul>
+  <p>Si cierras sesión o COSPLAN desactiva tu cuenta, los datos de tu móvil no se borran.</p>
+
+  <h2 id="eliminar">Eliminar tu cuenta</h2>
+  <p>Puedes pedir que se elimine tu cuenta en cualquier momento escribiendo a COSPLAN, que es quien gestiona las cuentas: desde la app (⋮ → Acerca de → <strong>Eliminar mi cuenta</strong>), que prepara el correo, o directamente a <a href="mailto:cosplan@cosplan.com?subject=Eliminar%20mi%20cuenta%20de%20Sintograma">cosplan@cosplan.com</a> con el asunto «Eliminar mi cuenta de Sintograma» desde el email de la cuenta. Se borran tu email, tu contraseña y las sesiones de tus móviles. Más detalles en <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</p>
 
   <h2>Internet y permisos</h2>
-  <p>La app <strong>no tiene el permiso de acceso a internet</strong>, así que Android no le permite enviar datos a ningún sitio.</p>
-  <p>Solo pide permisos de <strong>Bluetooth</strong> («Dispositivos cercanos» en Android 12 o posterior), y únicamente cuando usas «Sincronizar con otro móvil». En Android 11 o anterior, para buscar otros móviles por Bluetooth Android exige además el permiso de ubicación: la app no consulta ni guarda tu ubicación.</p>
+  <p>La app usa internet <strong>solo para la cuenta</strong> (pedir acceso, entrar, comprobar que la cuenta sigue activa y cerrar sesión). Además, la tienda de aplicaciones puede indicarle si hay una versión nueva, sin que la app envíe datos personales.</p>
+  <p>En Android pide permisos de <strong>Bluetooth</strong> («Dispositivos cercanos» en Android 12 o posterior) únicamente para «Sincronizar con otro móvil». En Android 11 o anterior, para buscar otros móviles por Bluetooth Android exige además el permiso de ubicación: la app no consulta ni guarda tu ubicación. En iPhone pide el permiso de Bluetooth para lo mismo.</p>
 
   <h2>Cuando tú compartes algo</h2>
-  <p>Hay tres acciones que sacan información del móvil, y solo ocurren cuando tú las eliges:</p>
+  <p>Hay tres acciones que sacan información del ciclo fuera del móvil, y solo ocurren cuando tú las eliges:</p>
   <ul>
     <li><strong>Compartir la gráfica en PDF</strong>, con los datos de cabecera y los registros de ese ciclo.</li>
     <li><strong>Exportar una copia de seguridad</strong>, un archivo con todos tus datos.</li>
     <li><strong>Sincronizar con otro móvil</strong> por Bluetooth.</li>
   </ul>
-  <p>En los dos primeros casos se abre el menú de compartir de Android y eres tú quien elige el destino (correo, WhatsApp, Drive, tu profesional sanitario…). A partir de ahí, ese archivo queda sujeto a la política de privacidad del servicio que elijas. Guarda las copias en un lugar seguro, porque contienen tus datos de salud.</p>
-  <p>Al <strong>sincronizar con otro móvil</strong> (por ejemplo, el de tu pareja), todos tus datos se envían directamente por Bluetooth al móvil que elijas, sin pasar por internet ni por ningún servidor. Los dos móviles tienen que estar cerca, con la app abierta, y la primera vez Android os pide vincularlos con un código que sale en los dos; la conexión va cifrada. Antes de enviar a un móvil nuevo la app te pregunta si quieres hacerlo. En el otro móvil los datos quedan guardados igual que en el tuyo.</p>
+  <p>En los dos primeros casos se abre el menú de compartir del móvil y eres tú quien elige el destino (correo, WhatsApp, Drive, tu profesional sanitario…). A partir de ahí, ese archivo queda sujeto a la política de privacidad del servicio que elijas. Guarda las copias en un lugar seguro, porque contienen tus datos de salud.</p>
+  <p>Al <strong>sincronizar con otro móvil</strong> (por ejemplo, el de tu pareja), todos tus datos se envían directamente por Bluetooth al móvil que elijas, sin pasar por internet ni por ningún servidor. Los dos móviles tienen que estar cerca, con la app abierta, y la primera vez el sistema os pide vincularlos con un código que sale en los dos; la conexión va cifrada. Antes de enviar a un móvil nuevo la app te pregunta si quieres hacerlo. En el otro móvil los datos quedan guardados igual que en el tuyo.</p>
   <p>Al <strong>importar una copia</strong>, la app lee el archivo que eliges y sustituye con él los datos del móvil. No se envía nada.</p>
 
-  <h2>Cómo borrar tus datos</h2>
-  <p>Puedes borrar un día desde la propia app. Para borrarlo todo, desinstala la app o borra sus datos en los ajustes de Android (Aplicaciones → Sintograma → Almacenamiento → Borrar datos). Como el desarrollador no guarda ninguna copia, no hay nada más que borrar.</p>
+  <h2>Cómo borrar los datos del ciclo</h2>
+  <p>Puedes borrar un día desde la propia app. Para borrarlo todo, desinstala la app o, en Android, borra sus datos en los ajustes (Aplicaciones → Sintograma → Almacenamiento → Borrar datos). Como ni el desarrollador ni COSPLAN guardan ninguna copia, no hay nada más que borrar.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir el acceso, la rectificación o la supresión de los datos de tu cuenta, u oponerte a su tratamiento, escribiendo a <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. Si crees que no se han atendido bien, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">www.aepd.es</a>).</p>
 
   <h2>Menores</h2>
   <p>La app no está dirigida a menores de edad.</p>
@@ -74,7 +92,7 @@
   <p>Si la app cambia su forma de tratar los datos, esta página se actualizará con una nueva fecha.</p>
 
   <h2>Contacto</h2>
-  <p>Para cualquier duda sobre esta política o sobre la app: <a href="mailto:ruizcis.dev@gmail.com">ruizcis.dev@gmail.com</a></p>
+  <p>Sobre tu cuenta: <a href="mailto:cosplan@cosplan.com">cosplan@cosplan.com</a>. Sobre la app o esta política: <a href="mailto:ruizcis.dev@gmail.com">ruizcis.dev@gmail.com</a>.</p>
 </main>
 </body>
 </html>
